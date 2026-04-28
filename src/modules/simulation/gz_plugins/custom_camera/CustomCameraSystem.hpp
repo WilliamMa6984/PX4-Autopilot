@@ -33,6 +33,8 @@
 
 #pragma once
 
+#include "CustomCameraSensor.hpp"
+
 #include <gz/sim/System.hh>
 #include <gz/transport/Node.hh>
 #include <gz/sensors/CameraSensor.hh>
@@ -60,5 +62,6 @@ public:
 private:
 	// Add your private member variables and methods here
 	gz::transport::Node _node;
+	std::unordered_map<gz::sim::Entity, std::shared_ptr<custom::CustomCameraSensor>> entitySensorMap;
 };
 } // end namespace custom
